@@ -7,4 +7,3 @@
 6. I will add some enemies using the colorRect function (I will change to cars and trucks later) these enemies will move along the road in front of the player
 7. I will add a function called hit for when the player gets hit by a car. It will make the player lose a life and go back to the beginning
 8. I will add a query on startup for what difficulty the player would like
-9. 
