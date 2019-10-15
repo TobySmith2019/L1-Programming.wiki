@@ -1,0 +1,43 @@
+I will have many variables, functions, arrays and constants to make this program, these are:
+- enemySize - var
+- enemyXpos - array
+- enemyYpos - array
+- enemySpeed - var
+- enemyYposChooser - array
+- playerSize - var
+- playerXpos - var
+- playerYpos - var
+- playerSpeed - var
+- W_KEY - const
+- D_KEY - const
+- A_KEY - const
+- S_KEY - const
+- wKeyPressed - var
+- dKeyPressed - var
+- aKeyPressed - var
+- sKeyPressed - var
+- lives - var
+- level - var
+- difficultySpeed - var
+- score - var
+- enemyMax - var
+- ROAD_HEIGHT - const
+- gameStarting - var
+- oneClick - var
+
+Functions:
+- mainloop
+- colorRect(x, y, w, h, c)
+- drawBackground
+- drawEnemy
+- enemyMove
+- drawPlayer
+- startPos
+- playerMove
+- enemyTeleport
+- enemyHit
+- setDifficulty
+- textRender(text, c, x, y, font)
+- nextLevel
+- keyPressed(evt)
+- keyReleased(evt)
