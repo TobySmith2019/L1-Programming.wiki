@@ -26,7 +26,9 @@ I will have many variables, functions, arrays and constants to make this program
 - oneClick - var
 
 Functions:
+
 //Loop Runs Code 50 Times Per Second
+
             mainloop 
                  //Sets Startup Positions And Variables
                  if gameStarting == true then set the difficulty variables, start position and set gameStarting to false
